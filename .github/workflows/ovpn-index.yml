@@ -1,0 +1,33 @@
+name: Update OpenVPN index
+
+# Rebuilds ovpn/index.txt whenever .ovpn files in the ovpn/ folder change.
+# The IranUnlocked app reads this list and downloads every file in it.
+on:
+  push:
+    branches: [ main ]
+    paths: [ 'ovpn/**' ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build index
+        run: |
+          cd ovpn
+          find . -maxdepth 1 -type f \( -iname '*.ovpn' -o -iname '*.conf' \) -printf '%f\n' | LC_ALL=C sort > index.txt
+          echo "Files:"; cat index.txt
+      - name: Commit index
+        run: |
+          if git diff --quiet -- ovpn/index.txt && git ls-files --error-unmatch ovpn/index.txt >/dev/null 2>&1; then
+            echo "index unchanged"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ovpn/index.txt
+          git commit -m "Update OpenVPN index"
+          git push
