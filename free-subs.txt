@@ -1,0 +1,14 @@
+# IranUnlocked — free subscriptions list
+# The app reads this file automatically on the Subscriptions screen.
+# Edit it any time; no app update is needed.
+#
+# Format (one per line):   name|url
+# Lines starting with # and blank lines are ignored.
+
+VPN-cat|https://raw.githubusercontent.com/ShadowException/VPN/refs/heads/main/configs/VPN-cat
+پترنیها|https://raw.githubusercontent.com/patterniha/Free-Configs/main/configs.txt
+AzadNet|https://raw.githubusercontent.com/AzadNetCH/Clash/main/AzadNet.txt
+hamedp71|https://zaya.link/hamedp71
+Lantern|https://lantern.darkpx.workers.dev/sub
+مهسا|https://raw.githubusercontent.com/hiddify/hiddify-app/refs/heads/main/test.configs/mahsa
+انانیموس|https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt
