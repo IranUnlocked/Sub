@@ -17,4 +17,9 @@ IranUnlocked_IT_89.ovpn
 IranUnlocked_KZ_89.ovpn
 IranUnlocked_NO_89.ovpn
 IranUnlocked_PE_89.ovpn
+🇨🇾100¹.ovpn
+🇩🇪100¹.ovpn
+🇭🇺100¹.ovpn
 🇳🇱 1.ovpn
+🇳🇱100¹.ovpn
+🇷🇺100¹.ovpn
