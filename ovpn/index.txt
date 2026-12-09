@@ -18,13 +18,21 @@ IranUnlocked_KZ_89.ovpn
 IranUnlocked_NO_89.ovpn
 IranUnlocked_PE_89.ovpn
 🇦🇱 101.ovpn
+🇦🇱 102.ovpn
 🇧🇴 101.ovpn
 🇨🇦 101.ovpn
 🇨🇾100¹.ovpn
 🇩🇪100¹.ovpn
+🇩🇰 102.ovpn
 🇭🇺100¹.ovpn
+🇮🇳 102.ovpn
+🇮🇷 102.ovpn
+🇮🇹 102.ovpn
+🇲🇦 102.ovpn
 🇳🇱 1.ovpn
 🇳🇱100¹.ovpn
 🇳🇴 101.ovpn
 🇵🇪 101.ovpn
+🇵🇪 102.ovpn
 🇷🇺100¹.ovpn
+🇺🇦 102.ovpn
