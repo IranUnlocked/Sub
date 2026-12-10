@@ -9,7 +9,15 @@
 100-09.ovpn
 100-10.ovpn
 100-12.ovpn
+@IranUnlocked 🇦🇪 106.ovpn
 @IranUnlocked 🇦🇱 101.ovpn
+@IranUnlocked 🇦🇱 106.ovpn
+@IranUnlocked 🇨🇦 106.ovpn
+@IranUnlocked 🇫🇷 106.ovpn
+@IranUnlocked 🇮🇷 106.ovpn
+@IranUnlocked 🇲🇦 106.ovpn
+@IranUnlocked 🇵🇱 106.ovpn
+@IranUnlocked 🇺🇦 106.ovpn
 @IranUnlocked🇦🇪102_2.ovpn
 @IranUnlocked🇦🇲102.ovpn
 @IranUnlocked🇧🇪102.ovpn
