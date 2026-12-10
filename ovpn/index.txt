@@ -32,6 +32,20 @@ IranUnlocked_IT_89.ovpn
 IranUnlocked_KZ_89.ovpn
 IranUnlocked_NO_89.ovpn
 IranUnlocked_PE_89.ovpn
+ovpn01.ovpn
+ovpn02.ovpn
+ovpn03.ovpn
+ovpn04.ovpn
+ovpn05.ovpn
+ovpn06.ovpn
+ovpn07.ovpn
+ovpn08.ovpn
+ovpn09.ovpn
+ovpn10.ovpn
+ovpn11.ovpn
+ovpn12.ovpn
+ovpn13.ovpn
+ovpn14.ovpn
 🇦🇱 101.ovpn
 🇦🇱 102.ovpn
 🇧🇴 101.ovpn
