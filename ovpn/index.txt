@@ -77,7 +77,6 @@ ovpn11.ovpn
 ovpn12.ovpn
 ovpn13.ovpn
 ovpn14.ovpn
-🇦🇱 101.ovpn
 🇧🇴 101.ovpn
 🇨🇦 101.ovpn
 🇨🇾100¹.ovpn
