@@ -7,6 +7,7 @@
 
 VPN-cat|https://raw.githubusercontent.com/ShadowException/VPN/refs/heads/main/configs/VPN-cat
 پترنیها|https://raw.githubusercontent.com/patterniha/Free-Configs/main/configs.txt
+AzadNet|https://raw.githubusercontent.com/AzadNetCH/Clash/main/AzadNet.txt
 hamedp71|https://zaya.link/hamedp71
 Lantern|https://lantern.darkpx.workers.dev/sub
 مهسا|https://raw.githubusercontent.com/hiddify/hiddify-app/refs/heads/main/test.configs/mahsa
