@@ -12,3 +12,4 @@ Lantern|https://lantern.darkpx.workers.dev/sub
 مهسا|https://raw.githubusercontent.com/hiddify/hiddify-app/refs/heads/main/test.configs/mahsa
 انانیموس|https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt
 vpnclientpro|https://rvhtregethub-wq.github.io/vpnclientpro3/subscription.txt
+https://raw.githubusercontent.com/AzadNetCH/Clash/main/AzadNet.txt
