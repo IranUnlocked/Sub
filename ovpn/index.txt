@@ -1,4 +1,3 @@
-@IranUnlocked 102.ovpn
 @IranUnlocked 103.ovpn
 @IranUnlocked 104.ovpn
 @IranUnlocked 105.ovpn
