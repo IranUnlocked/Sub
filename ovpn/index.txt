@@ -25,7 +25,6 @@
 @IranUnlocked 124.ovpn
 @IranUnlocked 85.ovpn
 @IranUnlocked 86.ovpn
-@IranUnlocked 87.ovpn
 @IranUnlocked 88.ovpn
 @IranUnlocked 89.ovpn
 @IranUnlocked 90.ovpn
@@ -52,7 +51,6 @@
 @IranUnlocked 🇨🇦 18.ovpn
 @IranUnlocked 🇨🇦 19.ovpn
 @IranUnlocked 🇨🇦 20.ovpn
-@IranUnlocked 🇨🇭 22.ovpn
 @IranUnlocked 🇩🇪 26.ovpn
 @IranUnlocked 🇪🇸 30.ovpn
 @IranUnlocked 🇫🇮 31.ovpn
@@ -60,14 +58,11 @@
 @IranUnlocked 🇫🇷 33.ovpn
 @IranUnlocked 🇬🇪 34.ovpn
 @IranUnlocked 🇬🇹 35.ovpn
-@IranUnlocked 🇭🇷 36.ovpn
 @IranUnlocked 🇮🇷 40.ovpn
 @IranUnlocked 🇮🇷 41.ovpn
 @IranUnlocked 🇮🇹 43.ovpn
 @IranUnlocked 🇯🇵 44.ovpn
 @IranUnlocked 🇰🇷 45.ovpn
-@IranUnlocked 🇲🇫 49.ovpn
-@IranUnlocked 🇳🇱 50.ovpn
 @IranUnlocked 🇳🇱 52.ovpn
 @IranUnlocked 🇳🇱 53.ovpn
 @IranUnlocked 🇳🇴 55.ovpn
@@ -78,7 +73,6 @@
 @IranUnlocked 🇵🇱 65.ovpn
 @IranUnlocked 🇵🇱 66.ovpn
 @IranUnlocked 🇷🇸 69.ovpn
-@IranUnlocked 🇹🇷 73.ovpn
 @IranUnlocked 🇺🇦 75.ovpn
 @IranUnlocked 🇺🇦 76.ovpn
 @IranUnlocked 🇺🇸 78.ovpn
