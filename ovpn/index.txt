@@ -25,7 +25,6 @@
 @IranUnlocked 125.ovpn
 @IranUnlocked 126.ovpn
 @IranUnlocked 127.ovpn
-@IranUnlocked 130.ovpn
 @IranUnlocked 131.ovpn
 @IranUnlocked 132.ovpn
 @IranUnlocked 133.ovpn
@@ -34,7 +33,6 @@
 @IranUnlocked 136.ovpn
 @IranUnlocked 137.ovpn
 @IranUnlocked 138.ovpn
-@IranUnlocked 139.ovpn
 @IranUnlocked 85.ovpn
 @IranUnlocked 86.ovpn
 @IranUnlocked 88.ovpn
