@@ -1,3 +1,13 @@
+@Amir_webstudio[🇦🇪].ovpn
+@Amir_webstudio[🇦🇹].ovpn
+@Amir_webstudio[🇧🇪].ovpn
+@Amir_webstudio[🇨🇭].ovpn
+@Amir_webstudio[🇨🇵].ovpn
+@Amir_webstudio[🇩🇪].ovpn
+@Amir_webstudio[🇪🇦].ovpn
+@Amir_webstudio[🇭🇷].ovpn
+@Amir_webstudio[🇹🇷].ovpn
+@Amir_webstudio[🇺🇲].ovpn
 @IranUnlocked 100.ovpn
 @IranUnlocked 101.ovpn
 @IranUnlocked 102.ovpn
@@ -87,18 +97,8 @@
 @IranUnlocked-Hamrah 🇷🇸 70.ovpn
 @IranUnlocked-Hamrah 🇸🇬 72.ovpn
 @IranUnlocked-Hamrah 🇹🇷 74.ovpn
-@Amir_webstudio[🇦🇹].ovpn
-@Amir_webstudio[🇺🇲].ovpn
-🇨🇦@PewezaTech(تلگرام).ovpn
-🇧🇴@PewezaTech(تلگرام).ovpn
-@Amir_webstudio[🇩🇪].ovpn
-@Amir_webstudio[🇹🇷].ovpn
-@Amir_webstudio[🇧🇪].ovpn
-@Amir_webstudio[🇦🇪].ovpn
-🇵🇪@PewezaTech(تلگرام).ovpn
-@Amir_webstudio[🇭🇷].ovpn
-@Amir_webstudio[🇨🇭].ovpn
-🇳🇴@PewezaTech(تلگرام).ovpn
-@Amir_webstudio[🇨🇵].ovpn
-@Amir_webstudio[🇪🇦].ovpn
 🇦🇱@PewezaTech(تلگرام).ovpn
+🇧🇴@PewezaTech(تلگرام).ovpn
+🇨🇦@PewezaTech(تلگرام).ovpn
+🇳🇴@PewezaTech(تلگرام).ovpn
+🇵🇪@PewezaTech(تلگرام).ovpn
