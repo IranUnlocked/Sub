@@ -130,6 +130,7 @@
 @IranUnlocked 244.ovpn
 @IranUnlocked 245.ovpn
 @IranUnlocked 246.ovpn
+@IranUnlocked 254.ovpn
 @IranUnlocked 90.ovpn
 @IranUnlocked 91.ovpn
 @IranUnlocked 92.ovpn
@@ -184,4 +185,3 @@
 @IranUnlocked-Hamrah 🇷🇸 70.ovpn
 @IranUnlocked-Hamrah 🇸🇬 72.ovpn
 @IranUnlocked-Hamrah 🇹🇷 74.ovpn
-@IranUnlocked 254.ovpn
