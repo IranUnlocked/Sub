@@ -30,7 +30,6 @@
 @IranUnlocked 133.ovpn
 @IranUnlocked 134.ovpn
 @IranUnlocked 135.ovpn
-@IranUnlocked 136.ovpn
 @IranUnlocked 137.ovpn
 @IranUnlocked 138.ovpn
 @IranUnlocked 140.ovpn
@@ -132,7 +131,6 @@
 @IranUnlocked 🇳🇱 52.ovpn
 @IranUnlocked 🇳🇱 53.ovpn
 @IranUnlocked 🇳🇴 55.ovpn
-@IranUnlocked 🇵🇪 58.ovpn
 @IranUnlocked 🇵🇪 59.ovpn
 @IranUnlocked 🇵🇱 63.ovpn
 @IranUnlocked 🇵🇱 64.ovpn
