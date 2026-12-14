@@ -9,6 +9,10 @@
 
 # --- auto-updating public sources ---
 https://raw.githubusercontent.com/ALIILAPRO/MTProtoProxy/main/mtproto.txt
+https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt
+https://raw.githubusercontent.com/soroushmirzaei/telegram-proxies-collector/main/proxies
+https://raw.githubusercontent.com/yebekhe/MTProtoCollector/main/proxy/mtproto.txt
+https://raw.githubusercontent.com/MHK-1/MTProto-Proxy/main/mtproto.txt
 https://raw.githubusercontent.com/shablin/mtproto-proxy/main/data/valid_proxy.txt
 
 # --- hand-picked proxies ---
