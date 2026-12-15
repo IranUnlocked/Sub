@@ -140,7 +140,7 @@
 @IranUnlocked 97.ovpn
 @IranUnlocked 98.ovpn
 @IranUnlocked 99.ovpn
-@IranUnlocked 🇦🇪 1.ovpn
+@IranUnlocked 1.ovpn
 @IranUnlocked 🇦🇪 79.ovpn
 @IranUnlocked 🇦🇫 84.ovpn
 @IranUnlocked 🇦🇱 6.ovpn
