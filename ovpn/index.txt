@@ -70,7 +70,6 @@
 @IranUnlocked 217.ovpn
 @IranUnlocked 218.ovpn
 @IranUnlocked 221.ovpn
-@IranUnlocked 223.ovpn
 @IranUnlocked 231.ovpn
 @IranUnlocked 232.ovpn
 @IranUnlocked 233.ovpn
