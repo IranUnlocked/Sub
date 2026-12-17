@@ -112,6 +112,11 @@
 @IranUnlocked 299.ovpn
 @IranUnlocked 300.ovpn
 @IranUnlocked 301.ovpn
+@IranUnlocked 302.ovpn
+@IranUnlocked 303.ovpn
+@IranUnlocked 304.ovpn
+@IranUnlocked 305.ovpn
+@IranUnlocked 306.ovpn
 @IranUnlocked 90.ovpn
 @IranUnlocked 91.ovpn
 @IranUnlocked 92.ovpn
@@ -159,8 +164,3 @@
 @IranUnlocked-PureVPN 294.ovpn
 @IranUnlocked-PureVPN 295.ovpn
 @IranUnlocked-PureVPN 296.ovpn
-@IranUnlocked 302.ovpn
-@IranUnlocked 303.ovpn
-@IranUnlocked 304.ovpn
-@IranUnlocked 305.ovpn
-@IranUnlocked 306.ovpn
