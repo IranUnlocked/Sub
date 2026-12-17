@@ -168,3 +168,13 @@
 @IranUnlocked-Windscribe 309.ovpn
 @IranUnlocked-Windscribe 310.ovpn
 @IranUnlocked-Windscribe 311.ovpn
+@IranUnlocked-CyberGhost 313.ovpn
+@IranUnlocked-CyberGhost 314.ovpn
+@IranUnlocked-CyberGhost 312.ovpn
+@IranUnlocked-CyberGhost 319.ovpn
+@IranUnlocked-CyberGhost 316.ovpn
+@IranUnlocked-CyberGhost 317.ovpn
+@IranUnlocked-CyberGhost 318.ovpn
+@IranUnlocked-CyberGhost 315.ovpn
+@IranUnlocked-CyberGhost 320.ovpn
+@IranUnlocked-CyberGhost 321.ovpn
