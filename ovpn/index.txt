@@ -163,3 +163,8 @@
 @IranUnlocked-PureVPN 294.ovpn
 @IranUnlocked-PureVPN 295.ovpn
 @IranUnlocked-PureVPN 296.ovpn
+@IranUnlocked-Windscribe 307.ovpn
+@IranUnlocked-Windscribe 308.ovpn
+@IranUnlocked-Windscribe 309.ovpn
+@IranUnlocked-Windscribe 310.ovpn
+@IranUnlocked-Windscribe 311.ovpn
