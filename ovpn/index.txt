@@ -154,3 +154,8 @@
 @IranUnlocked-PureVPN 294.ovpn
 @IranUnlocked-PureVPN 295.ovpn
 @IranUnlocked-PureVPN 296.ovpn
+@IranUnlocked 297.ovpn
+@IranUnlocked 298.ovpn
+@IranUnlocked 299.ovpn
+@IranUnlocked 300.ovpn
+@IranUnlocked 301.ovpn
