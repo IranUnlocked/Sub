@@ -88,7 +88,6 @@
 @IranUnlocked 254.ovpn
 @IranUnlocked 257.ovpn
 @IranUnlocked 258.ovpn
-@IranUnlocked 259.ovpn
 @IranUnlocked 260.ovpn
 @IranUnlocked 262.ovpn
 @IranUnlocked 269.ovpn
@@ -109,7 +108,6 @@
 @IranUnlocked 305.ovpn
 @IranUnlocked 306.ovpn
 @IranUnlocked 90.ovpn
-@IranUnlocked 91.ovpn
 @IranUnlocked 92.ovpn
 @IranUnlocked 95.ovpn
 @IranUnlocked 96.ovpn
@@ -125,7 +123,6 @@
 @IranUnlocked 🇧🇴 15.ovpn
 @IranUnlocked 🇫🇷 32.ovpn
 @IranUnlocked 🇬🇪 34.ovpn
-@IranUnlocked 🇮🇷 40.ovpn
 @IranUnlocked 🇮🇷 41.ovpn
 @IranUnlocked 🇯🇵 44.ovpn
 @IranUnlocked 🇰🇷 45.ovpn
@@ -145,9 +142,6 @@
 @IranUnlocked-CyberGhost 319.ovpn
 @IranUnlocked-CyberGhost 320.ovpn
 @IranUnlocked-CyberGhost 321.ovpn
-@IranUnlocked-CyberGhost 322.ovpn
-@IranUnlocked-CyberGhost 323.ovpn
-@IranUnlocked-CyberGhost 324.ovpn
 @IranUnlocked-CyberGhost 325.ovpn
 @IranUnlocked-CyberGhost 326.ovpn
 @IranUnlocked-CyberGhost 327.ovpn
@@ -173,14 +167,8 @@
 @IranUnlocked-CyberGhost 359.ovpn
 @IranUnlocked-PureVPN 287.ovpn
 @IranUnlocked-PureVPN 288.ovpn
-@IranUnlocked-PureVPN 289.ovpn
-@IranUnlocked-PureVPN 293.ovpn
-@IranUnlocked-PureVPN 294.ovpn
-@IranUnlocked-PureVPN 296.ovpn
 @IranUnlocked-PureVPN 328.ovpn
 @IranUnlocked-PureVPN 329.ovpn
-@IranUnlocked-PureVPN 330.ovpn
-@IranUnlocked-PureVPN 331.ovpn
 @IranUnlocked-PureVPN 332.ovpn
 @IranUnlocked-PureVPN 333.ovpn
 @IranUnlocked-PureVPN 334.ovpn
