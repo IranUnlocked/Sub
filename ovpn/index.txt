@@ -102,10 +102,8 @@
 @IranUnlocked 300.ovpn
 @IranUnlocked 301.ovpn
 @IranUnlocked 302.ovpn
-@IranUnlocked 303.ovpn
 @IranUnlocked 304.ovpn
 @IranUnlocked 305.ovpn
-@IranUnlocked 306.ovpn
 @IranUnlocked 90.ovpn
 @IranUnlocked 92.ovpn
 @IranUnlocked 95.ovpn
@@ -173,7 +171,6 @@
 @IranUnlocked-CyberGhost 448.ovpn
 @IranUnlocked-CyberGhost 449.ovpn
 @IranUnlocked-CyberGhost 450.ovpn
-@IranUnlocked-PureVPN 287.ovpn
 @IranUnlocked-PureVPN 288.ovpn
 @IranUnlocked-PureVPN 328.ovpn
 @IranUnlocked-PureVPN 329.ovpn
@@ -181,8 +178,6 @@
 @IranUnlocked-PureVPN 333.ovpn
 @IranUnlocked-PureVPN 334.ovpn
 @IranUnlocked-PureVPN 335.ovpn
-@IranUnlocked-PureVPN 336.ovpn
-@IranUnlocked-PureVPN 337.ovpn
 @IranUnlocked-PureVPN 360.ovpn
 @IranUnlocked-PureVPN 361.ovpn
 @IranUnlocked-PureVPN 362.ovpn
@@ -216,7 +211,6 @@
 @IranUnlocked-Windscribe 308.ovpn
 @IranUnlocked-Windscribe 309.ovpn
 @IranUnlocked-Windscribe 310.ovpn
-@IranUnlocked-Windscribe 311.ovpn
 @IranUnlocked-Windscribe 412.ovpn
 @IranUnlocked-Windscribe 413.ovpn
 @IranUnlocked-Windscribe 414.ovpn
