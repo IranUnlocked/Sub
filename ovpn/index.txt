@@ -235,3 +235,4 @@
 @IranUnlocked-Windscribe 510.ovpn
 @IranUnlocked-Windscribe 511.ovpn
 @IranUnlocked-Windscribe 512.ovpn
+@IranUnlocked-Windscribe 559.ovpn
