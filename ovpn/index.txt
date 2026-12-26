@@ -243,7 +243,6 @@
 @IranUnlocked-PureVPN 524.ovpn
 @IranUnlocked-PureVPN 525.ovpn
 @IranUnlocked-PureVPN 526.ovpn
-@IranUnlocked-PureVPN 561.ovpn
 @IranUnlocked-PureVPN 562.ovpn
 @IranUnlocked-PureVPN 563.ovpn
 @IranUnlocked-PureVPN 564.ovpn
