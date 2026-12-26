@@ -93,16 +93,6 @@
 @IranUnlocked 300.ovpn
 @IranUnlocked 304.ovpn
 @IranUnlocked 305.ovpn
-@IranUnlocked 586.ovpn
-@IranUnlocked 587.ovpn
-@IranUnlocked 588.ovpn
-@IranUnlocked 589.ovpn
-@IranUnlocked 590.ovpn
-@IranUnlocked 591.ovpn
-@IranUnlocked 592.ovpn
-@IranUnlocked 593.ovpn
-@IranUnlocked 594.ovpn
-@IranUnlocked 595.ovpn
 @IranUnlocked 92.ovpn
 @IranUnlocked 95.ovpn
 @IranUnlocked 96.ovpn
