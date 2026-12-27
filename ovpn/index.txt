@@ -6,11 +6,9 @@
 @IranUnlocked 149.ovpn
 @IranUnlocked 150.ovpn
 @IranUnlocked 151.ovpn
-@IranUnlocked 152.ovpn
 @IranUnlocked 153.ovpn
 @IranUnlocked 154.ovpn
 @IranUnlocked 160.ovpn
-@IranUnlocked 161.ovpn
 @IranUnlocked 162.ovpn
 @IranUnlocked 163.ovpn
 @IranUnlocked 164.ovpn
