@@ -41,7 +41,6 @@
 @IranUnlocked 254.ovpn
 @IranUnlocked 257.ovpn
 @IranUnlocked 260.ovpn
-@IranUnlocked 262.ovpn
 @IranUnlocked 271.ovpn
 @IranUnlocked 273.ovpn
 @IranUnlocked 297.ovpn
@@ -81,7 +80,6 @@
 @IranUnlocked-CyberGhost 548.ovpn
 @IranUnlocked-CyberGhost 549.ovpn
 @IranUnlocked-CyberGhost 560.ovpn
-@IranUnlocked-CyberGhost 573.ovpn
 @IranUnlocked-CyberGhost 574.ovpn
 @IranUnlocked-CyberGhost 575.ovpn
 @IranUnlocked-CyberGhost 576.ovpn
@@ -111,12 +109,8 @@
 @IranUnlocked-CyberGhost 639.ovpn
 @IranUnlocked-CyberGhost 640.ovpn
 @IranUnlocked-CyberGhost 641.ovpn
-@IranUnlocked-CyberGhost 642.ovpn
 @IranUnlocked-CyberGhost 643.ovpn
-@IranUnlocked-CyberGhost 644.ovpn
-@IranUnlocked-CyberGhost 645.ovpn
 @IranUnlocked-CyberGhost 646.ovpn
-@IranUnlocked-CyberGhost 647.ovpn
 @IranUnlocked-CyberGhost 648.ovpn
 @IranUnlocked-CyberGhost 649.ovpn
 @IranUnlocked-CyberGhost 650.ovpn
@@ -124,7 +118,6 @@
 @IranUnlocked-CyberGhost 652.ovpn
 @IranUnlocked-CyberGhost 653.ovpn
 @IranUnlocked-CyberGhost 654.ovpn
-@IranUnlocked-CyberGhost 655.ovpn
 @IranUnlocked-CyberGhost 656.ovpn
 @IranUnlocked-CyberGhost 657.ovpn
 @IranUnlocked-CyberGhost 658.ovpn
@@ -172,9 +165,6 @@
 @IranUnlocked-PureVPN 570.ovpn
 @IranUnlocked-PureVPN 571.ovpn
 @IranUnlocked-PureVPN 572.ovpn
-@IranUnlocked-PureVPN 596.ovpn
-@IranUnlocked-PureVPN 599.ovpn
-@IranUnlocked-PureVPN 602.ovpn
 @IranUnlocked-PureVPN 615.ovpn
 @IranUnlocked-PureVPN 616.ovpn
 @IranUnlocked-PureVPN 617.ovpn
@@ -189,7 +179,6 @@
 @IranUnlocked-SekurVPN 514.ovpn
 @IranUnlocked-Windscribe 427.ovpn
 @IranUnlocked-Windscribe 478.ovpn
-@IranUnlocked-Windscribe 503.ovpn
 @IranUnlocked-Windscribe 504.ovpn
 @IranUnlocked-Windscribe 512.ovpn
 @IranUnlocked-Windscribe 553.ovpn
