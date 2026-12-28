@@ -203,4 +203,4 @@
 @IranUnlocked-Windscribe 612.ovpn
 @IranUnlocked-Windscribe 613.ovpn
 @IranUnlocked-Windscribe 614.ovpn
-_IranUnlocked-CCryptoVPN_700.ovpn
+@IranUnlocked-CCryptoVPN_700.ovpn
