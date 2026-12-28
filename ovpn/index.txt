@@ -192,3 +192,17 @@
 @IranUnlocked-Windscribe 612.ovpn
 @IranUnlocked-Windscribe 613.ovpn
 @IranUnlocked-Windscribe 614.ovpn
+_IranUnlocked_717.ovpn
+_IranUnlocked_719.ovpn
+_IranUnlocked_724.ovpn
+_IranUnlocked_725.ovpn
+_IranUnlocked_726.ovpn
+_IranUnlocked_727.ovpn
+_IranUnlocked_732.ovpn
+_IranUnlocked_733.ovpn
+_IranUnlocked_734.ovpn
+_IranUnlocked_735.ovpn
+_IranUnlocked_740.ovpn
+_IranUnlocked_741.ovpn
+_IranUnlocked_742.ovpn
+_IranUnlocked_743.ovpn
