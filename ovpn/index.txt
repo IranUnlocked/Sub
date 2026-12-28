@@ -204,5 +204,5 @@ _IranUnlocked_732.ovpn
 @IranUnlocked_735.ovpn
 @IranUnlocked_740.ovpn
 @IranUnlocked_741.ovpn
-_IranUnlocked_742.ovpn
+@IranUnlocked_742.ovpn
 _IranUnlocked_743.ovpn
