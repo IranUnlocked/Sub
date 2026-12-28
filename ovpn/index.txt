@@ -196,7 +196,7 @@
 @IranUnlocked_719.ovpn
 @IranUnlocked_724.ovpn
 _IranUnlocked_725.ovpn
-_IranUnlocked_726.ovpn
+@IranUnlocked_726.ovpn
 @IranUnlocked_727.ovpn
 @IranUnlocked_732.ovpn
 @IranUnlocked_733.ovpn
