@@ -185,7 +185,6 @@
 @IranUnlocked-CyberGhost 698.ovpn
 @IranUnlocked-CyberGhost 699.ovpn
 @IranUnlocked-PureVPN 570.ovpn
-@IranUnlocked-PureVPN 571.ovpn
 @IranUnlocked-PureVPN 615.ovpn
 @IranUnlocked-PureVPN 616.ovpn
 @IranUnlocked-PureVPN 617.ovpn
