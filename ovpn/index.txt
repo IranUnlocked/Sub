@@ -50,11 +50,7 @@
 @IranUnlocked 305.ovpn
 @IranUnlocked 745.ovpn
 @IranUnlocked 746.ovpn
-@IranUnlocked 747.ovpn
-@IranUnlocked 748.ovpn
 @IranUnlocked 749.ovpn
-@IranUnlocked 750.ovpn
-@IranUnlocked 751.ovpn
 @IranUnlocked 752.ovpn
 @IranUnlocked 753.ovpn
 @IranUnlocked 754.ovpn
@@ -66,7 +62,6 @@
 @IranUnlocked 760.ovpn
 @IranUnlocked 761.ovpn
 @IranUnlocked 762.ovpn
-@IranUnlocked 763.ovpn
 @IranUnlocked 764.ovpn
 @IranUnlocked 765.ovpn
 @IranUnlocked 766.ovpn
