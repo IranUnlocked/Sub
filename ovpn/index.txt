@@ -64,7 +64,6 @@
 @IranUnlocked 762.ovpn
 @IranUnlocked 764.ovpn
 @IranUnlocked 765.ovpn
-@IranUnlocked 766.ovpn
 @IranUnlocked 767.ovpn
 @IranUnlocked 768.ovpn
 @IranUnlocked 769.ovpn
@@ -204,7 +203,6 @@
 @IranUnlocked-Windscribe 605.ovpn
 @IranUnlocked-Windscribe 607.ovpn
 @IranUnlocked-Windscribe 608.ovpn
-@IranUnlocked-Windscribe 609.ovpn
 @IranUnlocked-Windscribe 610.ovpn
 @IranUnlocked-Windscribe 612.ovpn
 @IranUnlocked_717.ovpn
