@@ -76,14 +76,7 @@
 @IranUnlocked 🇳🇱 53.ovpn
 @IranUnlocked 🇵🇪 59.ovpn
 @IranUnlocked 🇺🇦 76.ovpn
-@IranUnlocked-744.ovpn
 @IranUnlocked-745.ovpn
-@IranUnlocked-746.ovpn
-@IranUnlocked-747.ovpn
-@IranUnlocked-748.ovpn
-@IranUnlocked-749.ovpn
-@IranUnlocked-750.ovpn
-@IranUnlocked-751.ovpn
 @IranUnlocked-752.ovpn
 @IranUnlocked-753.ovpn
 @IranUnlocked-CyberGhost 315.ovpn
@@ -93,7 +86,6 @@
 @IranUnlocked-CyberGhost 353.ovpn
 @IranUnlocked-CyberGhost 356.ovpn
 @IranUnlocked-CyberGhost 444.ovpn
-@IranUnlocked-CyberGhost 447.ovpn
 @IranUnlocked-CyberGhost 455.ovpn
 @IranUnlocked-CyberGhost 458.ovpn
 @IranUnlocked-CyberGhost 466.ovpn
@@ -137,8 +129,6 @@
 @IranUnlocked-CyberGhost 640.ovpn
 @IranUnlocked-CyberGhost 641.ovpn
 @IranUnlocked-CyberGhost 643.ovpn
-@IranUnlocked-CyberGhost 650.ovpn
-@IranUnlocked-CyberGhost 651.ovpn
 @IranUnlocked-CyberGhost 656.ovpn
 @IranUnlocked-CyberGhost 657.ovpn
 @IranUnlocked-CyberGhost 658.ovpn
