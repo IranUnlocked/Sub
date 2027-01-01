@@ -179,19 +179,12 @@
 @IranUnlocked-Windscribe 553.ovpn
 @IranUnlocked-Windscribe 605.ovpn
 @IranUnlocked_717.ovpn
-@IranUnlocked_719.ovpn
 @IranUnlocked_724.ovpn
 @IranUnlocked_725.ovpn
-@IranUnlocked_726.ovpn
-@IranUnlocked_727.ovpn
 @IranUnlocked_732.ovpn
 @IranUnlocked_733.ovpn
-@IranUnlocked_734.ovpn
-@IranUnlocked_735.ovpn
 @IranUnlocked_740.ovpn
 @IranUnlocked_741.ovpn
-@IranUnlocked_742.ovpn
-@IranUnlocked_743.ovpn
 @IranUnlocked_780.ovpn
 @IranUnlocked_781.ovpn
 @IranUnlocked_782.ovpn
