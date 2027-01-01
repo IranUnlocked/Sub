@@ -51,11 +51,9 @@
 @IranUnlocked 753.ovpn
 @IranUnlocked 754.ovpn
 @IranUnlocked 757.ovpn
-@IranUnlocked 758.ovpn
 @IranUnlocked 761.ovpn
 @IranUnlocked 762.ovpn
 @IranUnlocked 764.ovpn
-@IranUnlocked 767.ovpn
 @IranUnlocked 768.ovpn
 @IranUnlocked 769.ovpn
 @IranUnlocked 🇦🇪 79.ovpn
@@ -177,11 +175,9 @@
 @IranUnlocked-SekurVPN 514.ovpn
 @IranUnlocked-Windscribe 427.ovpn
 @IranUnlocked-Windscribe 478.ovpn
-@IranUnlocked-Windscribe 504.ovpn
 @IranUnlocked-Windscribe 512.ovpn
 @IranUnlocked-Windscribe 553.ovpn
 @IranUnlocked-Windscribe 605.ovpn
-@IranUnlocked-Windscribe 610.ovpn
 @IranUnlocked_717.ovpn
 @IranUnlocked_719.ovpn
 @IranUnlocked_724.ovpn
@@ -274,4 +270,3 @@
 @IranUnlocked_875.ovpn
 @IranUnlocked_876.ovpn
 @IranUnlocked_877.ovpn
-@IranUnlocked_878.ovpn
